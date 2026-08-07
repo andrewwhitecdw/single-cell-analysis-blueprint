@@ -46,7 +46,7 @@ sh get-docker.sh
 ```
 docker run --gpus all --pull always --rm -it \
     --shm-size=1g --ulimit memlock=-1 --ulimit stack=67108864 \
-    -p 8888:8888 -p 8787:8787 -p 8786:8786
+    -p 8888:8888 -p 8787:8787 -p 8786:8786 \
     -v ~/single-cell-analysis-blueprint:/home/rapids/notebooks/single-cell-analysis-blueprint
     nvcr.io/nvidia/rapidsai/notebooks:26.02-cuda13-py3.12
 ```
