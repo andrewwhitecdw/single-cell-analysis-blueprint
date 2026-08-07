@@ -146,11 +146,11 @@ class GPUUMAPPlotter:
             fig.savefig(save_path, facecolor=background, bbox_inches='tight')
             print(f"Saved to {save_path}")
 
-        # Always close the figure to prevent automatic display by pyplot logic
-        plt.close(fig)
-
         if show:
             return fig
+
+        # Always close the figure to prevent automatic display by pyplot logic
+        plt.close(fig)
         return None
 
 # --- Convenience Wrapper ---
