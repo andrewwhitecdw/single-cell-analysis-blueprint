@@ -47,7 +47,7 @@ For those who are new to doing basic analysis for single cell data, the end to e
 
 | Notebook         | Description | Instance Type |
 |------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--|
-| 01_scRNA_analysis_preprocessing.ipynb | End to end workflow, where we understand the cells, run ETL on the data set then visiualize and explore the results. <br>This tutorial is good for all users | Standard Instance | 
+| 01_scRNA_analysis_preprocessing.ipynb | End to end workflow, where we understand the cells, run ETL on the data set then visualize and explore the results. <br>This tutorial is good for all users | Standard Instance | 
 | 02_scRNA_analysis_extended.ipynb | This notebook continues from the outputs of 01_scRNA_analysis_preprocessing.ipynb as an overview of methods that can be used to investigate transcriptional regulation | Standard Instance |
 | 03_scRNA_analysis_with_pearson_residuals.ipynb  | End to end workflow, like 01_scRNA_analysis_preprocessing.ipynb, but uses pearson residuals for normalization. | Standard Instance |
 | 04_scRNA_analysis_dask_out_of_core.ipynb | In this notebook, we show the scalability of the analysis to up to 11M cells easily by using Dask and out of core processing. | Advanced Instance |
