@@ -65,7 +65,9 @@ class GPUUMAPPlotter:
         self.coords_keys = valid_bases
             
         # 2. Add Color Columns (Handling Categoricals)
-        for key in self.color_keys:
+        requested_color_keys = list(self.color_keys)
+        valid_color_keys = []
+        for key in requested_color_keys:
             if key not in adata.obs:
                 print(f"Warning: Key '{key}' not found in adata.obs. Skipping.")
                 continue
@@ -74,6 +76,11 @@ class GPUUMAPPlotter:
             vals = adata.obs[key].values.astype(str)
             self.gdf[key] = vals
             self.gdf[key] = self.gdf[key].astype('category')
+            valid_color_keys.append(key)
+
+        if not valid_color_keys:
+            raise ValueError(f"No valid color keys found in {requested_color_keys}.")
+        self.color_keys = valid_color_keys
 
     def _get_color_map(self, key):
         """Generates a consistent color map for a given categorical key."""
