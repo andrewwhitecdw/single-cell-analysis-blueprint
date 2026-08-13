@@ -74,4 +74,4 @@ For alternate installation instructions, please refer to the [RAPIDS-singlecell 
 4. To conserve GPU memory, please remember to shut down your completed notebook's kernel before starting a new notebook.
 5. If your data download gets interrupted, please delete the files you intended to download and try again.
 6. The Standard RSC Instance (L40s) has 128GB of space (~90GB user usable).    
-7. If using an ARM based system, please conda install `compile` before installing `RAPIDS-singlecell` so that you can build `scikit-misc` from source/
+7. If using an ARM based system, please conda install `compilers` before installing `RAPIDS-singlecell` so that you can build `scikit-misc` from source/
