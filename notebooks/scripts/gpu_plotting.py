@@ -146,12 +146,12 @@ class GPUUMAPPlotter:
             fig.savefig(save_path, facecolor=background, bbox_inches='tight')
             print(f"Saved to {save_path}")
 
-        # Always close the figure to prevent automatic display by pyplot logic
-        plt.close(fig)
+        # Only close the figure when it is not being returned for display
+        if not show:
+            plt.close(fig)
+            return None
 
-        if show:
-            return fig
-        return None
+        return fig
 
 # --- Convenience Wrapper ---
 def plot_umap(adata, coords_key='X_umap', color_key='leiden', width=1200, height=1200, background='black', save_path=None):
