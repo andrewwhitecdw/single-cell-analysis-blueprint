@@ -381,8 +381,6 @@ jobs:
           check-disk: "false"
 
       - name: Setup docker env
-        env:
-          NGC_API_Key: ${{ secrets.NGC_API_KEY }}
         run: |
           # NOTE: Docker and tools already installed in pre-install step
           # This step now only verifies and displays system info
