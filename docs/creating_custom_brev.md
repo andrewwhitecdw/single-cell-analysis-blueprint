@@ -1,7 +1,7 @@
 # Creating a custom GPU instance using Brev
 The goal of this guide is to walk through the steps to create a custom GPU instance on NVIDIA Brev using the Brev Launchable interface.
 
-Brev provides access to a wide variety of GPU instances on difference cloud environment. While this provides you flexibility on pricing and avaiablity, it makes it difficult to test this launchable on every combination of compute environment and cloud environment. As such, some tinkering may be required to get the instance to work on the specific configuration you select. To use one of our recommended environments that is tested to work, please check out the [Quickstart Instructions](../README.md#quick-start). 
+Brev provides access to a wide variety of GPU instances in different cloud environments. While this provides you flexibility on pricing and availability, it makes it difficult to test this launchable on every combination of compute environment and cloud environment. As such, some tinkering may be required to get the instance to work on the specific configuration you select. To use one of our recommended environments that is tested to work, please check out the [Quickstart Instructions](../README.md#quick-start). 
 
 > [!WARNING]  
 > Our Docker Compose YAML files have a known issue when using GCP resources on Brev. We recommend using another cloud provider until this is resolved.
@@ -32,8 +32,8 @@ A second option to set up `rapids-singlecell` is to start by [Creating a Custom 
 1. Follow the instructions for [Creating a RAPIDS Brev Instance](https://docs.rapids.ai/deployment/stable/cloud/nvidia/brev/#option-1-setting-up-your-brev-gpu-instance).  Remember the RAPIDS version for Step 3.  Launch the instance.
 2. Download this repository into the instance.
 3. Download the `rapids-singlecell` repository into the instance. Follow their [installation instructions](https://rapids-singlecell.readthedocs.io/en/latest/installation.html). It is important to have the same RAPIDS version and CUDA Toolkit version as your installed RAPIDS versions. 
- For Brev, we currently default to CUDA Toolkit 13 to support Blackwell GPUs and CUDA Toolkit 12 for other GPUs. Therefore, you can install `rapids-singelcell` using `mamba env create -f conda/rsc_<RAPIDS VERSION>.yml'
-    - Example to install `rapids-singelcell` for 26.02
+ For Brev, we currently default to CUDA Toolkit 13 to support Blackwell GPUs and CUDA Toolkit 12 for other GPUs. Therefore, you can install `rapids-singlecell` using `mamba env create -f conda/rsc_<RAPIDS VERSION>.yml`
+    - Example to install `rapids-singlecell` for 26.02
     ```code
     mamba env create -f conda/rsc_rapids_26.02.yml
     ```
@@ -48,6 +48,6 @@ You can check this by going to the command line and running `nvcc --version` ins
     ```    
 4. Activate the mamba environment and run the notebooks/your code.
    ```code
-   mamba activate rapids-singelcell
+   mamba activate rapids-singlecell
    ```
 
