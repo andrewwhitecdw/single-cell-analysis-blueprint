@@ -467,7 +467,6 @@ jobs:
 
           mkdir -p ${HOST_CACHE_DIR}
           echo "[Info]: the docker image pull done, save it to cache path now"
-          docker save $DOCKER_IMG_NAME:$DOCKER_IMG_TAG > ${HOST_CACHE_DIR}/${DOCKER_IMG_CACHE_NAME}.tar
           docker save -o ${HOST_CACHE_DIR}/${DOCKER_IMG_CACHE_NAME}.tar $DOCKER_IMG_NAME:$DOCKER_IMG_TAG
           ls -alh ${HOST_CACHE_DIR}
           echo "[Info]: the docker image pull done, save it to cache path now --- Done"
