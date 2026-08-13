@@ -46,8 +46,8 @@ sh get-docker.sh
 ```
 docker run --gpus all --pull always --rm -it \
     --shm-size=1g --ulimit memlock=-1 --ulimit stack=67108864 \
-    -p 8888:8888 -p 8787:8787 -p 8786:8786
-    -v ~/single-cell-analysis-blueprint:/home/rapids/notebooks/single-cell-analysis-blueprint
+    -p 8888:8888 -p 8787:8787 -p 8786:8786 \
+    -v ~/single-cell-analysis-blueprint:/home/rapids/notebooks/single-cell-analysis-blueprint \
     nvcr.io/nvidia/rapidsai/notebooks:26.02-cuda13-py3.12
 ```
 **Note:** The volume is currently assuming that you cloned the `single-cell-analysis-blueprint` repository into your `HOME` folder (`~/single-cell-analysis-blueprint`).  If you did not clone it there, please change the `~/single-cell-analysis-blueprint` portion of the above to the correct path before running the command.
@@ -55,10 +55,10 @@ docker run --gpus all --pull always --rm -it \
 
 ### 4. Install the Extra RAPIDS-singlecell Libraries into the Running Container
 Once the container is running, 
-- if the provisioned system is an external cloud or workstation, please use a web browser to navigate to the system's IP address and it's port 8888.  Example `http://192.168.1.2:8888`
-- if the provisioned system is your sustem, then use `http://127.0.0.1:8888`.
+- if the provisioned system is an external cloud or workstation, please use a web browser to navigate to the system's IP address and its port 8888.  Example `http://192.168.1.2:8888`
+- if the provisioned system is your system, then use `http://127.0.0.1:8888`.
 
-Once the JupyterLab instance loads, open the terminal form the JupyterLab GUI, and run:
+Once the JupyterLab instance loads, open the terminal from the JupyterLab GUI, and run:
 ```
 cd /home/rapids/notebooks/single-cell-analysis-blueprint
 pip install -r requirements.txt
@@ -74,4 +74,4 @@ For alternate installation instructions, please refer to the [RAPIDS-singlecell 
 4. To conserve GPU memory, please remember to shut down your completed notebook's kernel before starting a new notebook.
 5. If your data download gets interrupted, please delete the files you intended to download and try again.
 6. The Standard RSC Instance (L40s) has 128GB of space (~90GB user usable).    
-7. If using an ARM based system, please conda install `compile` before installing `RAPIDS-singlecell` so that you can build `scikit-misc` from source/
+7. If using an ARM based system, please conda install `compilers` before installing `RAPIDS-singlecell` so that you can build `scikit-misc` from source/
