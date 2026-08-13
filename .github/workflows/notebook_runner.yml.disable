@@ -77,7 +77,7 @@ jobs:
           echo "docker_img_cache_name=${DOCKER_IMG_CACHE_NAME}" >> $GITHUB_OUTPUT
 
           NOTEBOOK_FILENAME="${{ matrix.NOTEBOOK_FILENAME }}"
-          NOTEBOOK_BASENAME=$(basename "$NOTEBOOK_FILENAME" | cut -d. -f1)
+          NOTEBOOK_BASENAME=$(basename "$NOTEBOOK_FILENAME" .ipynb)
           echo "notebook_filename=${NOTEBOOK_FILENAME}" >> $GITHUB_OUTPUT
           echo "notebook_basename=${NOTEBOOK_BASENAME}" >> $GITHUB_OUTPUT
 
