@@ -9,8 +9,8 @@ Overview of the best practices for creating and updating issues for __PROJECT_NA
 Community | Developers
 
 ### See also
-- [Contributing Code]({CONTRIBUTING.md})
-- [Pull Requests]({maintainers/work-management/prs.md})
+- [Contributing Code](CONTRIBUTING.md)
+- [Pull Requests](maintainers/work-management/prs.md)
 
 ## Create an issue
 
